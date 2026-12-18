@@ -1,0 +1,13 @@
+# Never upload secrets or local-only files. The live site reads its settings from Vercel's environment variables.
+.env
+.env.*
+**/.env
+**/.env.*
+node_modules
+**/node_modules
+frontend/dist
+branding
+*.log
+SETUP.md
+firestore.rules
+backend/src/scripts
